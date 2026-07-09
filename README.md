@@ -1,8 +1,8 @@
-# DireitoFácil — Documentação
+# Meu Benefício Fácil — Documentação
 
-Documentação pública do **DireitoFácil**, plataforma web mobile-first que permite ao cidadão brasileiro descobrir gratuitamente a quais benefícios previdenciários federais (INSS) tem direito e gerar, mediante pagamento por uso, os requerimentos administrativos necessários para protocolar esses pedidos junto aos órgãos competentes.
+Documentação pública do **Meu Benefício Fácil**, plataforma web mobile-first que permite ao cidadão brasileiro descobrir gratuitamente a quais benefícios previdenciários federais (INSS) tem direito e gerar, mediante pagamento por uso, os requerimentos administrativos necessários para protocolar esses pedidos junto aos órgãos competentes.
 
-## O que é o DireitoFácil
+## O que é o Meu Benefício Fácil
 
 - **Consulta gratuita** de direitos previdenciários, com formulário adaptativo e assistência de IA.
 - **Geração paga** de requerimentos administrativos em PDF, entregues via download e WhatsApp.
